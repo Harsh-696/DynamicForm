@@ -148,7 +148,7 @@ struct CheckboxComponent: View {
             }
         }
 
-        if let fullRange = attributed.range(of: label) {
+        if attributed.range(of: label) != nil {
             for run in attributed.runs {
                 if run.link == nil {
                     let runRange = run.range
