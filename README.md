@@ -22,7 +22,7 @@ On top of that I built a **Component Registry** — a single place that looks at
 
 ## Folder Structure
 
-
+```
 DynamicForm/
 ├── Models/
 │   ├── FormField.swift       — what a single field looks like in Swift
@@ -49,7 +49,7 @@ DynamicForm/
 │
 └── Resources/
     └── FormData.swift        — the JSON payload as a Swift string
-
+```
 ---
 
 ## What I Implemented
